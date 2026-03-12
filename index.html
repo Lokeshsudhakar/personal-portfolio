@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katari Lokesh | Full Stack Developer</title>
+    <link rel="icon" type="image/png" href="assets/images/kl.png">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="cursor-dot"></div>
+<div class="cursor-outline"></div>
+    <div id="scroll-progress"></div>
+
+    <canvas id="cyber-canvas"></canvas>
+
+    <header>
+        <nav id="navbar">
+            <div class="logo">K<span class="text-gradient">L.</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certifications">Certifications</a></li> 
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm <br><span class="text-gradient">Katari Lokesh</span></h1>
+            <h2>I'm a <span class="typewriter-text" data-words='["Full Stack Developer", "Python Expert", "AWS Cloud Specialist", "Web Devoloper"]'></span><span class="cursor">|</span></h2>
+            <p>I build exceptional digital experiences bridging clean frontend interfaces with scalable Python & AWS backends.</p>
+            <div class="cta-buttons">
+                <a href="#projects" class="btn primary-btn">View My Work</a>
+                <a href="assets/docs/KATARI_LOKESH.RESUME.1.pdf" class="btn secondary-btn">Download Resume</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="image-wrapper">
+                <img src="assets/images/portfolio.jpeg" alt="Katari Lokesh" class="profile-pic">
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section-padding">
+        <h2 class="section-title">About <span class="text-gradient">Me</span></h2>
+        <p class="section-subtitle">Learn More About Me</p>
+        
+        <div class="glass-card about-card">
+            <h3 class="about-role">Full Stack <span class="text-gradient">Web Developer</span></h3>
+            
+            <p class="about-bio">I am Katari Lokesh, a passionate and detail-oriented Web Developer. I have experience in building and customizing responsive websites and scalable web applications. My core skills include <strong>HTML5, CSS3, JavaScript, Python, and SQL</strong>.</p>
+            
+            <div class="about-details-grid">
+                <div class="detail-item"><i class="fas fa-graduation-cap"></i> <span><strong>Degree:</strong> B.E. Computer Science Engineering</span></div>
+                <div class="detail-item"><i class="fas fa-university"></i> <span><strong>College:</strong> Velammal Institute of Technology</span></div>
+                <div class="detail-item"><i class="fas fa-calendar-alt"></i> <span><strong>Date of Birth:</strong> 08 February 2003</span></div>
+                <div class="detail-item"><i class="fas fa-flag"></i> <span><strong>Nationality:</strong> Indian</span></div>
+                <div class="detail-item"><i class="fas fa-map-marker-alt"></i> <span><strong>Location:</strong> Tirupati, Andhra Pradesh, India</span></div>
+                <div class="detail-item"><i class="fas fa-laptop-code"></i> <span><strong>Specialization:</strong> Full Stack Development</span></div>
+                <div class="detail-item"><i class="fas fa-phone"></i> <span><strong>Phone:</strong> +91 9177658206</span></div>
+                <div class="detail-item"><i class="fas fa-envelope"></i> <span><strong>Email:</strong> lokeshsudhakar218@gmail.com</span></div>
+            </div>
+            
+            <p class="about-tagline">Enthusiastic and detail-oriented developer with a strong foundation in modern web technologies.</p>
+        </div>
+    </section>
+
+    <section id="skills" class="section-padding">
+        <h2 class="section-title">Technical <span class="text-gradient">Arsenal</span></h2>
+        
+        <div class="skills-container">
+            
+            <div class="skill-group">
+                <h3 class="skill-group-title">Frontend</h3>
+                <div class="skill-cards-grid">
+                    <div class="glass-card skill-box">
+                        <i class="fa-brands fa-html5 skill-icon"></i>
+                        <span>HTML5</span>
+                    </div>
+                    <div class="glass-card skill-box">
+                        <i class="fa-brands fa-css3-alt skill-icon"></i>
+                        <span>CSS3</span>
+                    </div>
+                    <div class="glass-card skill-box">
+                        <i class="fa-brands fa-js skill-icon"></i>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-group">
+                <h3 class="skill-group-title">Backend & Tools</h3>
+                <div class="skill-cards-grid">
+                    <div class="glass-card skill-box">
+                        <i class="fa-brands fa-python skill-icon"></i>
+                        <span>Python</span>
+                    </div>
+                    <div class="glass-card skill-box">
+                        <i class="fas fa-database skill-icon"></i>
+                        <span>MySQL</span>
+                    </div>
+                    <div class="glass-card skill-box">
+                        <i class="fa-brands fa-aws skill-icon"></i>
+                        <span>AWS Cloud</span>
+                    </div>
+                    <div class="glass-card skill-box">
+                        <i class="fas fa-file-code skill-icon"></i>
+                        <span>VS Code & Git</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="projects" class="section-padding">
+        <h2 class="section-title">Latest <span class="text-gradient">Builds</span></h2>
+        
+        <div class="projects-grid">
+            
+            <div class="glass-card project-card">
+                <div class="project-image-wrapper">
+                    <img src="assets/images/e-com.jpg" alt="Food Delivery Project Icon" class="project-icon">
+                </div>
+                <div class="project-content">
+                    <h3>mssr Food Delivery</h3>
+                    <p>A complete full-stack solution featuring dynamic menu generation, interactive shopping cart, secure user authentication, and backend database interaction.</p>
+                    <div class="tech-tags">
+                        <span>Full Stack</span><span>Python</span><span>HTML/CSS/JS</span><span>MySQL</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://mssr-food.netlify.app/" target="_blank" class="btn primary-btn project-btn">Live Demo</a>
+                        <a href="#" class="btn secondary-btn project-btn"><i class="fab fa-github"></i> Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card project-card">
+                <div class="project-image-wrapper">
+                    <img src="assets/images/netflix.jpg" alt="React Project Icon" class="project-icon">
+                </div>
+                <div class="project-content">
+                    <h3>NEtube Video Dashboard</h3>
+                    <p>An interactive data dashboard built to handle asynchronous API calls, manage application state, and render complex UI components dynamically. (React / API Integration example).</p>
+                    <div class="tech-tags">
+                        <span>React</span><span>Modern JS</span><span>REST API</span><span>CSS Grid</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://netube-v.netlify.app/" target="_blank" class="btn primary-btn project-btn">Live Demo</a>
+                        <a href="#" class="btn secondary-btn project-btn"><i class="fab fa-github"></i> Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card project-card">
+                <div class="project-image-wrapper">
+                    <img src="assets/images/hero.jpeg" alt="Portfolio Project Icon" class="project-icon">
+                </div>
+                <div class="project-content">
+                    <h3>Professional Portfolio</h3>
+                    <p>This exact portfolio website, designed and engineered from scratch to demonstrate key full-stack skills with semantic HTML, modern responsive CSS, and high-performance vanilla JavaScript animations.</p>
+                    <div class="tech-tags">
+                        <span>Vanilla JS</span><span>HTML5</span><span>CSS3</span><span>Performance</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://katarilokesh.netlify.app/" target="_blank" class="btn primary-btn project-btn">Live Demo</a>
+                        <a href="#" class="btn secondary-btn project-btn"><i class="fab fa-github"></i> Code</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section id="certifications" class="section-padding">
+        <h2 class="section-title">My <span class="text-gradient">Credentials</span></h2>
+        
+        <div class="certifications-grid">
+            
+            <div class="glass-card cert-card">
+                <div class="cert-image-wrapper">
+                    <img src="assets/images/AWS.png" alt="AWS Cloud Practitioner Certificate" class="cert-image">
+                </div>
+                <div class="cert-content">
+                    <h3>Amazon Web Services</h3>
+                    <p class="issuer">Issued by: <strong>AWS SkillBuild</strong></p>
+                    <div class="tech-tags cert-tags">
+                        <span>Cloud</span><span>AWS</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card cert-card">
+                <div class="cert-image-wrapper">
+                    <img src="assets/images/DATA-SCIENCE.png" alt="Python for Data Science Certificate" class="cert-image">
+                </div>
+                <div class="cert-content">
+                    <h3>Python For Data Science</h3>
+                    <p class="issuer">Issued by: <strong>DLK Technologies</strong></p>
+                    <div class="tech-tags cert-tags">
+                        <span>Python</span><span>Data</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card cert-card">
+                <div class="cert-image-wrapper">
+                    <img src="assets/images/CLOUD.png" alt="IBM Journey to Cloud Certificate" class="cert-image">
+                </div>
+                <div class="cert-content">
+                    <h3>Journey to Cloud</h3>
+                    <p class="issuer">Issued by: <strong>IBM SkillBuild</strong></p>
+                    <div class="tech-tags cert-tags">
+                        <span>IBM Cloud</span><span>Infrastructure</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section id="contact" class="section-padding">
+        <h2 class="section-title">Let's <span class="text-gradient">Connect</span></h2>
+        <div class="contact-container">
+            <div class="glass-card contact-info">
+    <h3>Reach Out</h3>
+    <p><i class="fas fa-envelope"></i> <a href="mailto:lokeshsudhakar218@gmail.com" class="contact-link">lokeshsudhakar218@gmail.com</a></p>
+    
+    <p><i class="fas fa-phone"></i> <a href="tel:+919177658206" class="contact-link">+91 9177658206</a></p>
+    
+    <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/919177658206" target="_blank" class="contact-link">Chat on WhatsApp</a></p>
+    
+    <p><i class="fas fa-map-marker-alt"></i> Tirupati, Andhra Pradesh, India</p>
+
+    <div class="social-icons">
+        <a href="https://www.linkedin.com/in/lokeshsudhakar?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="social-icon"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/Lokeshsudhakar" target="_blank" class="social-icon"><i class="fab fa-github"></i></a>
+    </div>
+</div>
+            <form id="contact-form" action="https://formspree.io/f/xjgavqwl" method="POST" class="glass-card">
+    <input type="text" name="name" id="name" placeholder="Name" required>
+    <input type="email" name="_replyto" id="email" placeholder="Email" required>
+    <textarea name="message" id="message" rows="4" placeholder="Message" required></textarea>
+    
+    <input type="hidden" name="_next" value="https://katarilokesh.netlify.app/">
+    
+    <button type="submit" class="btn primary-btn w-100">Send Message</button>
+</form>
+        </div>
+    </section>
+
+   <footer>
+        <p>&copy; 2026 Katari Lokesh. Built with custom HTML, CSS & JS.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
